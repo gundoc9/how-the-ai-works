@@ -4,7 +4,7 @@ A dictionary of the machine behind the chat box, written for clinicians. Twenty-
 
 Each card is laid out like a syringe label: the term, a one-line description, and a warning stripe saying what it means in practice. Below the picture is one prompt to try in your own chatbot, with a Copy button. The five sections are the five syringes on the home screen's induction tray.
 
-Live at: https://gundoc9.github.io/how-the-ai-works/
+Live at: https://ganeshsivasankara.com/how-the-ai-works/
 
 ## What the pictures are
 
